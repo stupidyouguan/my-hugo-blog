@@ -1,0 +1,11 @@
+baseURL = 'https://updateyu.dpdns.org/'
+languageCode = 'zh-cn'
+title = 'yuyu的博客'
+theme = 'PaperMod'
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 10
